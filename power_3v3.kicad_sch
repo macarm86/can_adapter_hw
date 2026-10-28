@@ -771,7 +771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "449c5fc9-cc9c-4c2c-bd26-42bd77781412")
-		(property "Reference" "U4"
+		(property "Reference" "U2"
 			(at 146.05 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -824,6 +824,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 146.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 146.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "MCP1703A LDO 3.3V 250mA"
+			(at 146.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCP1703AT-3302E/CB"
+			(at 146.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 146.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8e51ece7-0289-41c5-8c64-67f9cb85377b")
 		)
@@ -836,7 +891,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/9b10e256-12e9-44e9-94c9-f31475b1cbb8"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -854,7 +909,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73fefb51-44fc-46b9-8016-e5766b488964")
-		(property "Reference" "C13"
+		(property "Reference" "C5"
 			(at 166.37 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -909,6 +964,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "1uF 25V X5R ±10%"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1d44b768-35ea-4d4e-911e-10667c94e5b5")
 		)
@@ -918,7 +1028,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/9b10e256-12e9-44e9-94c9-f31475b1cbb8"
-					(reference "C13")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -1170,7 +1280,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da66d1df-fc60-4e9e-bbf1-6069b9afb197")
-		(property "Reference" "C12"
+		(property "Reference" "C4"
 			(at 130.81 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1225,6 +1335,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "1uF 25V X5R ±10%"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "32a60e24-d81c-4ad4-97d3-38ef399a336f")
 		)
@@ -1234,7 +1399,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/9b10e256-12e9-44e9-94c9-f31475b1cbb8"
-					(reference "C12")
+					(reference "C4")
 					(unit 1)
 				)
 			)

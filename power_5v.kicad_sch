@@ -1233,12 +1233,6 @@
 		(uuid "3cc58ba7-2356-4d36-8fa3-f3c2176a34d2")
 	)
 	(junction
-		(at 101.6 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "446eaf52-5f22-4fd1-8645-22fc56d3f53f")
-	)
-	(junction
 		(at 177.8 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1269,20 +1263,10 @@
 		(uuid "d69b70e3-bbfb-4a5b-bfad-f78136033c27")
 	)
 	(junction
-		(at 88.9 88.9)
+		(at 101.6 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fd49f62d-62ed-4be3-b562-5330735fb20c")
-	)
-	(wire
-		(pts
-			(xy 101.6 90.17) (xy 101.6 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07410026-f44c-43b7-9fbc-4f22ab71eeb4")
+		(uuid "e34145e5-f356-43f1-bcf6-135a692bd484")
 	)
 	(wire
 		(pts
@@ -1296,7 +1280,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 97.79) (xy 88.9 99.06)
+			(xy 101.6 97.79) (xy 101.6 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1396,16 +1380,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 88.9) (xy 101.6 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4dc720d7-0d55-46ae-b7f0-f19b71e61be1")
-	)
-	(wire
-		(pts
 			(xy 116.84 93.98) (xy 114.3 93.98)
 		)
 		(stroke
@@ -1453,6 +1427,16 @@
 			(type default)
 		)
 		(uuid "600fb6ef-3150-436f-92ca-453384381be1")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 114.3 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e7017ff-117e-4a47-9e74-4838fbf331d6")
 	)
 	(wire
 		(pts
@@ -1506,23 +1490,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 90.17) (xy 88.9 88.9)
+			(xy 101.6 90.17) (xy 101.6 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cbd391b7-2f20-4968-b063-2ecfb2d575e9")
-	)
-	(wire
-		(pts
-			(xy 101.6 88.9) (xy 114.3 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d064b3c3-a365-43e5-a002-5c27f32ceb24")
 	)
 	(wire
 		(pts
@@ -1556,16 +1530,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 97.79) (xy 101.6 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e74aa7d4-bd0e-4447-b817-7b430e464f97")
-	)
-	(wire
-		(pts
 			(xy 152.4 93.98) (xy 165.1 93.98)
 		)
 		(stroke
@@ -1576,7 +1540,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 88.9) (xy 88.9 88.9)
+			(xy 88.9 88.9) (xy 101.6 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1597,7 +1561,7 @@
 	)
 	(hierarchical_label "VIN"
 		(shape input)
-		(at 80.01 88.9 180)
+		(at 88.9 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1618,7 +1582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0263828b-43af-4b38-8510-adb7b9eba113")
-		(property "Reference" "R9"
+		(property "Reference" "R3"
 			(at 180.34 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1673,6 +1637,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "10k 1% 100mW"
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ee44fe0c-455f-450d-8324-f91fb6a50d6f")
 		)
@@ -1682,89 +1701,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 101.6 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0fee1837-8fa4-4f02-9d99-1897cdb694d6")
-		(property "Reference" "C16"
-			(at 105.41 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 105.41 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 102.5652 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 101.6 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "395ea684-1aca-4380-b350-5299d3b968c3")
-		)
-		(pin "1"
-			(uuid "4b253859-d807-4845-8a36-8852f75b00e5")
-		)
-		(instances
-			(project "can_adapter"
-				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "C16")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -1782,7 +1719,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1012d4ad-9bfe-472b-b1d8-8a6a7bf72b7b")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 139.7 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1836,6 +1773,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 139.7 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 139.7 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "LMR16006X buck 60V 0.6A 700kHz"
+			(at 139.7 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LMR16006XDDCR"
+			(at 139.7 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 139.7 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "1a82a207-33dd-4901-8c65-3c40765390a1")
 		)
@@ -1857,7 +1849,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -1919,6 +1911,61 @@
 		)
 		(property "Description" "Inductor"
 			(at 171.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 171.45 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 171.45 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "22uH ±20%, Isat 0.95A, shielded"
+			(at 171.45 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SRN4018-220M"
+			(at 171.45 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 171.45 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2033,7 +2080,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3910fb3e-766a-4056-9c95-2cdb49745194")
-		(property "Reference" "R8"
+		(property "Reference" "R2"
 			(at 180.34 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2088,6 +2135,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "54.9k 1% 100mW"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0754K9L"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4386a01f-ec83-4526-984a-0cbe7541f958")
 		)
@@ -2097,7 +2199,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "R8")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -2192,7 +2294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50cf40a2-cd0d-4960-88c2-d4ee02ebeba3")
-		(property "Reference" "R7"
+		(property "Reference" "R1"
 			(at 120.65 97.028 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2245,6 +2347,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 120.65 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 120.65 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "100k 1% 100mW"
+			(at 120.65 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 120.65 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 120.65 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0b760cce-9c7b-474d-a201-0deb1c300c0c")
 		)
@@ -2254,247 +2411,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 88.9 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "53db5e64-fdb9-477f-91e4-df11476d00bb")
-		(property "Reference" "#PWR029"
-			(at 88.9 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a54c35c5-2be7-41b7-a231-d75e6600ae3a")
-		)
-		(instances
-			(project "can_adapter"
-				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 158.75 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "69ac70d3-5c82-4fb0-897a-60648e6da712")
-		(property "Reference" "C10"
-			(at 158.75 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100n"
-			(at 158.75 83.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 162.56 87.9348 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 158.75 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "730d815f-7372-4805-9b78-eca124197ac7")
-		)
-		(pin "2"
-			(uuid "7b081c60-4b6a-4002-bb11-6dc6375ff792")
-		)
-		(instances
-			(project "can_adapter"
-				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 190.5 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "80c79cad-929c-4450-b9e2-d34e954cac01")
-		(property "Reference" "C11"
-			(at 194.31 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 194.31 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 191.4652 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 190.5 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3288817c-1b51-4745-ae4b-6f34a19cfeb4")
-		)
-		(pin "1"
-			(uuid "dc2d7427-3906-467b-b5a2-8a3d6b95d121")
-		)
-		(instances
-			(project "can_adapter"
-				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "C11")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -2511,8 +2428,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8919fae8-d1bd-4c8c-ba8a-bf88560362d6")
-		(property "Reference" "#PWR046"
+		(uuid "53db5e64-fdb9-477f-91e4-df11476d00bb")
+		(property "Reference" "#PWR029"
 			(at 101.6 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2567,12 +2484,284 @@
 			)
 		)
 		(pin "1"
-			(uuid "3da4c2bb-48f2-4ba6-bf86-f778f8861560")
+			(uuid "a54c35c5-2be7-41b7-a231-d75e6600ae3a")
 		)
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "#PWR046")
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 158.75 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69ac70d3-5c82-4fb0-897a-60648e6da712")
+		(property "Reference" "C3"
+			(at 158.75 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 158.75 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 162.56 87.9348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 158.75 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 158.75 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 158.75 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "100nF 50V X7R ±10%"
+			(at 158.75 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 158.75 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 158.75 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "730d815f-7372-4805-9b78-eca124197ac7")
+		)
+		(pin "2"
+			(uuid "7b081c60-4b6a-4002-bb11-6dc6375ff792")
+		)
+		(instances
+			(project "can_adapter"
+				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 190.5 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80c79cad-929c-4450-b9e2-d34e954cac01")
+		(property "Reference" "C2"
+			(at 194.31 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 194.31 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 191.4652 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "10uF 25V X5R ±10%"
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNC"
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3288817c-1b51-4745-ae4b-6f34a19cfeb4")
+		)
+		(pin "1"
+			(uuid "dc2d7427-3906-467b-b5a2-8a3d6b95d121")
+		)
+		(instances
+			(project "can_adapter"
+				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -2736,7 +2925,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 88.9 93.98 0)
+		(at 101.6 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2746,8 +2935,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f76b447-479b-4dd7-af94-806f141e386f")
-		(property "Reference" "C9"
-			(at 92.71 92.7099 0)
+		(property "Reference" "C1"
+			(at 105.41 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2758,7 +2947,7 @@
 			)
 		)
 		(property "Value" "2.2u"
-			(at 92.71 95.2499 0)
+			(at 105.41 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2769,7 +2958,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 89.8652 97.79 0)
+			(at 102.5652 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2780,7 +2969,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 93.98 0)
+			(at 101.6 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2791,7 +2980,62 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 88.9 93.98 0)
+			(at 101.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 101.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 101.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "2.2uF 50V X7R ±10%"
+			(at 101.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31B225KBHNNNE"
+			(at 101.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 101.6 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2810,7 +3054,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "C9")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -2906,7 +3150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8169822-41b3-4027-93c6-ca1f6a491f3b")
-		(property "Reference" "D6"
+		(property "Reference" "D3"
 			(at 167.64 102.5524 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2961,6 +3205,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "SS16 Schottky 60V 1A"
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "onsemi"
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "339bbaf6-2a29-415d-bcec-a2988bc62148")
 		)
@@ -2970,7 +3269,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/7e073fc6-d146-40c1-b9f3-7d13920da517"
-					(reference "D6")
+					(reference "D3")
 					(unit 1)
 				)
 			)

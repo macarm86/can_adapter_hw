@@ -784,6 +784,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 132.08 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 132.08 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "PTC 0.2A hold / 0.4A trip, 30V"
+			(at 132.08 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMD1812P020TF/30"
+			(at 132.08 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "RUILON"
+			(at 132.08 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e701f3d3-2466-4d0c-9214-6aba50d6f3f6")
 		)
@@ -811,7 +866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24427772-cd7d-48ae-b79b-5bf68fb78b95")
-		(property "Reference" "D7"
+		(property "Reference" "D1"
 			(at 144.78 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -866,6 +921,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 142.24 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 142.24 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "SMAJ28CA TVS, bidirectional"
+			(at 142.24 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ28CA"
+			(at 142.24 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 142.24 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2af2ac47-2d7e-4e50-910a-78682e39d178")
 		)
@@ -875,7 +985,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/91cdd8c9-5ff0-4b1c-9d54-7bb329ae52d4"
-					(reference "D7")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -893,7 +1003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65b2b9c0-2c56-45b9-a374-80e6738413b8")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 152.7175 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -946,6 +1056,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "SS16 Schottky 60V 1A"
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "onsemi"
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c7d82b64-912d-428d-8cf9-94b2920ae037")
 		)
@@ -955,7 +1120,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/91cdd8c9-5ff0-4b1c-9d54-7bb329ae52d4"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)

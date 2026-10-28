@@ -2046,7 +2046,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fed8d0e-f547-433a-8a3c-5c4839740eef")
-		(property "Reference" "C15"
+		(property "Reference" "C7"
 			(at 119.38 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2101,6 +2101,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 115.57 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 115.57 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "100nF 50V X7R ±10%"
+			(at 115.57 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 115.57 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 115.57 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dfc3688d-e82b-4403-ac6e-d6467b7792a3")
 		)
@@ -2110,7 +2165,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/ab7345cb-54f6-4bd8-84ff-68969293bc36"
-					(reference "C15")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -2206,7 +2261,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70ddab0a-f39d-451b-9177-f9a9745b2d8e")
-		(property "Reference" "U5"
+		(property "Reference" "U3"
 			(at 126.6033 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2262,6 +2317,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 124.46 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 124.46 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "TJA1051T/3 CAN transceiver"
+			(at 124.46 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TJA1051T/3/1J"
+			(at 124.46 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "NXP"
+			(at 124.46 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "b42c01fc-d170-430c-a781-7a652d604b06")
 		)
@@ -2289,7 +2399,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/ab7345cb-54f6-4bd8-84ff-68969293bc36"
-					(reference "U5")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -2516,6 +2626,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 158.75 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 158.75 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" ""
+			(at 158.75 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 158.75 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 158.75 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db189f63-c4ce-4379-b853-b65d1794a092")
 		)
@@ -2665,6 +2830,61 @@
 		)
 		(property "Description" "Resistor"
 			(at 148.59 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 148.59 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 148.59 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "120R 1% 125mW"
+			(at 148.59 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1200T5E"
+			(at 148.59 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 148.59 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2857,7 +3077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0e2a9e4-eb72-43c7-81b4-1cc3c794d258")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at 105.41 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2912,6 +3132,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "100nF 50V X7R ±10%"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db66db41-6226-48d2-85db-f0e094c78a79")
 		)
@@ -2921,7 +3196,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/ab7345cb-54f6-4bd8-84ff-68969293bc36"
-					(reference "C8")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -2939,7 +3214,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e59c6f3a-365f-4137-98af-226bb1152b6b")
-		(property "Reference" "D1"
+		(property "Reference" "D4"
 			(at 181.61 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2995,6 +3270,61 @@
 				)
 			)
 		)
+		(property "KLC_S3.3" ""
+			(at 175.26 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 175.26 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "NUP2105L CAN ESD"
+			(at 175.26 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "onsemi"
+			(at 175.26 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 175.26 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1dac48f8-c2ce-4df8-aafe-101c749fc07b")
 		)
@@ -3007,7 +3337,7 @@
 		(instances
 			(project "can_adapter"
 				(path "/06d57658-e320-43d3-bc50-c06071f89525/ab7345cb-54f6-4bd8-84ff-68969293bc36"
-					(reference "D1")
+					(reference "D4")
 					(unit 1)
 				)
 			)
