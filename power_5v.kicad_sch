@@ -3238,7 +3238,7 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi"
+		(property "MPN" "SS16T3G"
 			(at 165.1 104.14 90)
 			(hide yes)
 			(show_name no)

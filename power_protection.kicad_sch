@@ -740,7 +740,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse"
+		(property "Value" "SMD1812P020TF/30"
 			(at 132.08 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1089,7 +1089,7 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi"
+		(property "MPN" "SS16T3G"
 			(at 152.4 91.44 0)
 			(hide yes)
 			(show_name no)

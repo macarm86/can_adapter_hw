@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-10-28T15:43:21+02:00"
+    "CreationDate": "2026-10-29T11:32:03+02:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -49,18 +49,8 @@
       "FilePolarity": "Positive"
     },
     {
-      "Path": "can_adapter-B_Paste.gbr",
-      "FileFunction": "SolderPaste,Bot",
-      "FilePolarity": "Positive"
-    },
-    {
       "Path": "can_adapter-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "can_adapter-B_Silkscreen.gbr",
-      "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {

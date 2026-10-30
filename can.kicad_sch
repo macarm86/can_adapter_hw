@@ -3303,7 +3303,7 @@
 				)
 			)
 		)
-		(property "MPN" "onsemi"
+		(property "MPN" "NUP2105LT1G"
 			(at 175.26 113.03 0)
 			(hide yes)
 			(show_name no)
