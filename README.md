@@ -4,8 +4,10 @@ A compact CAN to UART adapter board based on the STM32G431, designed in KiCad 10
 
 ![Assembled board, top view](docs/images/pcb-top.jpg)
 
-> This repository contains the hardware only. Firmware is not published yet
-> ([#3](https://github.com/macarm86/can_adapter_hw/issues/3)).
+This repository contains the hardware. The firmware is developed separately in
+[can_adapter_fw](https://github.com/macarm86/can_adapter_fw). It is at an early
+stage: it blinks the status LED, and CAN to UART forwarding is not implemented
+yet.
 
 ## Specifications
 
