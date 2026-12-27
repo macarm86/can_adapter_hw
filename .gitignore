@@ -1,0 +1,12 @@
+# KiCad: per-user state, backups, locks, caches
+*.kicad_prl
+*-backups/
+.history/
+*.lck
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
+
+# OS
+.DS_Store
