@@ -39,9 +39,12 @@ A compact CAN to UART adapter board based on the STM32G431, designed in KiCad 10
 | 2 | RX | PA2 |
 | 3 | TX | PA3 |
 
-Signal names follow the schematic. On the STM32G431, PA2 is the USART2 TX pin
-and PA3 is the RX pin by default, so the names are from the point of view of
-the connected device.
+Signal names are from the adapter's point of view: connect RX to the TX of the
+other device, and TX to its RX.
+
+**Firmware note:** PA2 and PA3 are USART2 TX and RX by default. They are swapped
+on the board to simplify routing, so the firmware must enable the USART RX/TX
+pin swap (`SWAP` bit in `USART_CR2`).
 
 **J3: SWD programming** (1×4 header, 2.54 mm)
 
