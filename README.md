@@ -65,6 +65,7 @@ resistor between CAN H and CAN L. It is open by default.
 | Path | Contents |
 |---|---|
 | [`hardware/`](hardware) | KiCad project; open `can_adapter.kicad_pro` |
+| [`hardware/3dmodels/`](hardware/3dmodels) | Simplified 3D models of J1 and J2 with their generator script ([render](docs/images/pcb-3d.jpg)) |
 | [`hardware/production/`](hardware/production) | Gerbers, BOM and placement file |
 | [`docs/schematic.pdf`](docs/schematic.pdf) | Schematic |
 
