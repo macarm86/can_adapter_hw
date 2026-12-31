@@ -730,15 +730,15 @@
 			(uuid "eabf3368-9d5f-4612-a3fb-11f784311d75")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Artem Makarenko/Workspace17/altium-library/3dmodels/Connector_Molex/Molex_CLIK-Mate_502386-0470_1x04-1MP_P1.25mm_Horizontal.stp"
+		(model "${KIPRJMOD}/3dmodels/CLIK-Mate_502386-0470_1x04_P1.25mm_Horizontal.step"
 			(offset
-				(xyz 0 -0.4 2.825)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -5390,15 +5390,15 @@
 			(uuid "17024aff-48e6-4c2e-b779-6f9eb9096934")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Artem Makarenko/Workspace17/altium-library/3dmodels/Connector_Molex/Molex_CLIK-Mate_502386-0370_1x03-1MP_P1.25mm_Horizontal.stp"
+		(model "${KIPRJMOD}/3dmodels/CLIK-Mate_502386-0370_1x03_P1.25mm_Horizontal.step"
 			(offset
-				(xyz 0 -0.4 2.825)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -7570,15 +7570,15 @@
 			(uuid "a71003fe-f59c-48bd-94e6-4824e8d9fd73")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/SMD1812B050TF_30.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1812_4532Metric.step"
 			(offset
-				(xyz 0 0 0.66)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
