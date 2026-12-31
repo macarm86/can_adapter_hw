@@ -36,6 +36,35 @@ def sym(width, y0, y1, z0, z1):
     return box(-width / 2, width / 2, y0, y1, z0, z1)
 
 
+def terminal(x):
+    """L-shaped terminal, 0.2 wide, bent towards the solder tail."""
+    t = 0.22  # approx.
+    toe, heel = REAR + 0.6, REAR - 0.5
+    front = FRONT + 0.9
+
+    def near(y, z):
+        return cq.selectors.BoxSelector(
+            (x - 1, y - 0.01, z - 0.01), (x + 1, y + 0.01, z + 0.01)
+        )
+
+    bent = (
+        cq.Workplane("YZ", origin=(x - 0.1, 0, 0))
+        .polyline(
+            [(heel, 2.1), (heel, 0), (toe, 0), (toe, t), (heel + t, t), (heel + t, 2.1)]
+        )
+        .close()
+        .extrude(0.2)
+    )
+    bent = bent.edges(near(heel, 0)).fillet(0.36)
+    bent = bent.edges(near(heel + t, t)).fillet(0.14)
+    bent = bent.edges(near(toe, t)).fillet(0.12)
+    bent = bent.edges(near(toe, 0)).fillet(0.05)
+    for z in (0.55, 1.35):
+        beam = box(x - 0.1, x + 0.1, front, heel + 0.1, z, z + 0.25)
+        bent = bent.union(beam.faces("<Y").edges("|X").fillet(0.1))
+    return bent
+
+
 def connector(n):
     a, b, d = SIZES[n]
     xs = [(i - (n - 1) / 2) * PITCH for i in range(n)]
@@ -46,34 +75,40 @@ def connector(n):
     nails = None
     for side in (-1, 1):
         x0, x1 = sorted((side * b / 2, side * (b / 2 + 0.2)))
-        nail = box(x0, x1, FRONT + 0.1, FRONT + 2.3, 0, 4.6)
+        nail = box(x0, x1, FRONT + 0.1, FRONT + 2.3, 0, 4.6).edges("|X").fillet(0.2)
         nails = nail if nails is None else nails.union(nail)
 
-    # Terminals: 0.2 wide, tail 0.6 behind the housing
     pins = None
     for x in xs:
-        pin = (
-            box(x - 0.1, x + 0.1, REAR - 0.5, REAR + 0.6, 0, 0.6)
-            .union(box(x - 0.1, x + 0.1, REAR - 1.0, REAR - 0.4, 0.35, 1.6))
-            .union(box(x - 0.1, x + 0.1, FRONT + 0.9, REAR - 0.9, 0.55, 0.8))
-            .union(box(x - 0.1, x + 0.1, FRONT + 0.9, REAR - 0.9, 1.35, 1.6))
-        )
-        pins = pin if pins is None else pins.union(pin)
+        pins = terminal(x) if pins is None else pins.union(terminal(x))
 
-    # Housing: narrower at the front, where the nails are; lower at the rear
+    # Housing: narrower at the front, where the nails are; lower at the rear.
+    # Radii are approx.
     body = sym(a, FRONT + 1.25, REAR, Z0, Z1).union(
         sym(b, FRONT, FRONT + 1.25, Z0, Z1)
     )
-    body = body.cut(sym(a + 1, REAR - 1.9, REAR, Z1 - 0.7, Z1))
+    body = body.cut(sym(a + 1, REAR - 1.9, REAR + 1, Z1 - 0.7, Z1 + 1))
+    body = body.edges("|Z").fillet(0.15)
+    body = body.faces(">Z").edges().fillet(0.1)
     # Frame around the window stays higher at the rear
-    body = body.union(sym(d + 0.9, REAR - 1.9, REAR, Z1 - 1.0, Z1 - 0.25))
+    frame = sym(d + 0.9, REAR - 2.1, REAR, Z1 - 1.0, Z1 - 0.25)
+    frame = frame.faces(">Y").edges("|Z").fillet(0.15)
+    body = body.union(frame.faces(">Z").edges("not <Y").fillet(0.08))
     # Mating cavity and the latch slot above it
-    body = body.cut(sym(opening, FRONT, REAR - 1.0, Z0 + 0.35, 3.2))
-    body = body.cut(sym(d + 0.3, FRONT, REAR - 1.0, 3.2, Z1 - 0.6))
+    cavity = sym(opening, FRONT - 1, REAR - 1.0, Z0 + 0.35, 3.2)
+    body = body.cut(cavity.edges("|Y").fillet(0.25))
+    latch = sym(d + 0.3, FRONT - 1, REAR - 1.0, 3.0, Z1 - 0.6)
+    body = body.cut(latch.edges("|Y and >Z").fillet(0.2))
     # Tongue
-    body = body.union(sym(tongue, FRONT + 0.5, REAR - 0.9, 1.75, Z_PICK))
+    shelf = sym(tongue, FRONT + 0.5, REAR - 0.9, 1.75, Z_PICK)
+    body = body.union(shelf.faces("<Y").edges().fillet(0.12))
     # Window, 2.4 deep
-    body = body.cut(sym(d, REAR - 3.4, REAR - 1.0, Z_PICK, Z1))
+    window = sym(d, REAR - 3.4, REAR - 1.0, Z_PICK, Z1 + 1)
+    body = body.cut(window.edges("|Z").fillet(0.15))
+    # Slots at the rear for the vertical part of the terminals (approx.)
+    for x in xs:
+        slot = box(x - 0.27, x + 0.27, REAR - 0.55, REAR + 1, Z0 - 1, 2.3)
+        body = body.cut(slot.edges("|Y and >Z").fillet(0.1))
     body = body.cut(pins).cut(nails)
 
     return (
